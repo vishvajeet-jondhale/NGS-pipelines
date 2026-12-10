@@ -1,0 +1,27 @@
+# large / generated data - never commit these
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.fa
+*.fasta
+*.fna
+*.gff
+*.gtf
+*.gbff
+*.sam
+*.bam
+*.bai
+*.vcf
+*.vcf.gz
+*.qza
+*.qzv
+*.CEL
+*.log
+*_extracted/
+*.jar
+# R / OS
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
